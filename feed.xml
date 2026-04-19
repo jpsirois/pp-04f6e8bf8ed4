@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Alexe Course (Private)</title>
+    <link>https://github.com/jpsirois/pp-04f6e8bf8ed4</link>
+    <language>en-us</language>
+    <itunes:author>JP</itunes:author>
+    <description>Private personal feed.</description>
+    <itunes:summary>Private personal feed.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+
+    <item>
+      <title>001 — Pre-Course</title>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-001</guid>
+      <pubDate>Mon, 13 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/001-pre-course.mp3" length="19276450" type="audio/mpeg"/>
+      <itunes:duration>00:43:42</itunes:duration>
+    </item>
+
+    <item>
+      <title>002 — Module 1</title>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-002</guid>
+      <pubDate>Tue, 14 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/002-module-1.m4a" length="90146217" type="audio/x-m4a"/>
+      <itunes:duration>02:32:33</itunes:duration>
+    </item>
+
+    <item>
+      <title>003 — Module 2</title>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-003</guid>
+      <pubDate>Wed, 15 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/003-module-2.m4a" length="91127345" type="audio/x-m4a"/>
+      <itunes:duration>02:30:05</itunes:duration>
+    </item>
+
+    <item>
+      <title>004 — Module 3</title>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-004</guid>
+      <pubDate>Thu, 16 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/004-module-3.m4a" length="95915949" type="audio/x-m4a"/>
+      <itunes:duration>02:01:52</itunes:duration>
+    </item>
+
+    <item>
+      <title>005 — Module 4</title>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-005</guid>
+      <pubDate>Fri, 17 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/005-module-4.m4a" length="95905997" type="audio/x-m4a"/>
+      <itunes:duration>02:00:35</itunes:duration>
+    </item>
+
+    <item>
+      <title>006 — Module 5</title>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-006</guid>
+      <pubDate>Sat, 18 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/006-module-5.m4a" length="88999150" type="audio/x-m4a"/>
+      <itunes:duration>02:13:05</itunes:duration>
+    </item>
+
+    <item>
+      <title>007 — Module 6</title>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-007</guid>
+      <pubDate>Sun, 19 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/007-module-6.m4a" length="89086302" type="audio/x-m4a"/>
+      <itunes:duration>02:24:41</itunes:duration>
+    </item>
+
+    <item>
+      <title>008 — Bonus</title>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">pp-alexe-008</guid>
+      <pubDate>Mon, 20 Apr 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/jpsirois/pp-04f6e8bf8ed4/main/audio/008-bonus.mp3" length="38667925" type="audio/mpeg"/>
+      <itunes:duration>01:31:15</itunes:duration>
+    </item>
+
+  </channel>
+</rss>
